@@ -5,7 +5,7 @@ JS.rb is internally referred to as rb.js. It makes for a sensible file name.
 The library is available as: 
 
 ___
-`rb.js` & `rb.min.js` and via `NPM`. 
+`rb.js`, `rb.min.js` & via `NPM`. 
 ___
 
 ## Stay Tuned..
