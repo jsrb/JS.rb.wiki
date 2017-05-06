@@ -6,9 +6,6 @@ The library is available as: `rb.js` & `rb.min.js` and via NPM.
 
 ___
 
-## Class
+___
 
-### Enumerator
-
-____
 ## Stay Tuned..
