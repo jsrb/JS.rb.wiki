@@ -10,10 +10,10 @@ ___
 
 JS.rb aims to bring the power and ease of Ruby to JavaScript. If you've spent anytime learning or working in Ruby, you will no doubt share an appreciation of the plethora of methods at your disposal and the seemingly straightforward nature of the language. 
 
-JS.rb is a `polyfill` library that provides access to some of the more widely used Ruby methods. A list of all the methods available in the current version are available in the documentation. 
+JS.rb is a `polyfill` library that provides access to some of the more widely used Ruby methods. A list of all the methods available in the current version are documented.
 
 ### A quick word on documentation: 
-It strives to be transparent with regard to the source code and detailed just enough, not to lose new developers in an avalanche of text.
+word
 
 ### Note to developers: 
 If there are improvements or method(s) you'd like to see and/or method(s) you would like to include in the next version, please send your submissions to isoscelesq@gmail.com and we will make it happen.
