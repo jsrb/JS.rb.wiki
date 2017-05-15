@@ -17,3 +17,6 @@ word
 
 ### Note to developers: 
 If there are improvements or method(s) you'd like to see and/or method(s) you would like to include in the next version, please send your submissions to isoscelesq@gmail.com and we will make it happen.
+
+### Version:
+JS.rb follows semantic versioning and is currently flagged as 1.0.0
