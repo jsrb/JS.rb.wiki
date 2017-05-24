@@ -2,7 +2,7 @@
 A class which allows both internal and external iteration.
 
 ## #Next
-Next returns the next object in the enumerator. Works for valid charCodes [a-b/A-B] and sequences such as days of the week and months of the year.
+Next returns the next object in the enumerator. Works for valid `charCodes` [a-zA-Z] and sequences such as days of the week and months of the year.
 
 example(s)  
 `'a'.next() // 'b'`  
@@ -18,7 +18,7 @@ To call next() on a Number, the Number must be wrapped in parenthesis
 - ---
 
 ## #Class
-Class returns the typeof a given primitive and of Objects. 
+Class returns the `typeof` a given primitive and of Objects. 
 
 `'a'.class() // "string"`      
 `"".class() === 'a'.class() // true`    
